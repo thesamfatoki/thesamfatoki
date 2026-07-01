@@ -16,9 +16,11 @@ interested in:
 📖 Programming 115
 
 
+
 ## Current Project
 
-🔧 
+🔧 budgeting app
+
 
 
 ## Learning
@@ -29,6 +31,7 @@ interested in:
 - digital electronics
 
 ---
+
 
 ## Portfolio
 
