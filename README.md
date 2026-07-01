@@ -1,44 +1,40 @@
-# Hi, I'm SAM 👋
+# hi, i'm SAM 👋
 
 🎓 Computer Systems Engineering Student @ TUT
 
-Interested in:
+interested in:
 
-- Firmware Engineering
-- Embedded Systems
+- firmware engineering
+- embedded systems
 - C/C++
-- Electronics
-- Linux
+- electronics
+- linux
 
----
 
 ## Current Focus
 
 📖 Programming 115
 
----
 
 ## Current Project
 
 🔧 
 
----
 
 ## Learning
 
 - C/C++
-- Git
-- Linux
-- Digital Electronics
+- git
+- linux
+- digital electronics
 
 ---
 
 ## Portfolio
 
-➡ engineering-portfolio
+engineering-portfolio
 
----
 
 ## Connect
 
-LinkedIn: https://www.linkedin.com/in/thesamfatoki/
+linkedIn: https://www.linkedin.com/in/thesamfatoki/
