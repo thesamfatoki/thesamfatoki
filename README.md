@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm SAM 👋
 
-<!--
-**thesamfatoki/thesamfatoki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Systems Engineering Student @ TUT
 
-Here are some ideas to get you started:
+Interested in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Firmware Engineering
+- Embedded Systems
+- C/C++
+- Electronics
+- Linux
+
+---
+
+## Current Focus
+
+📖 Programming 115
+
+---
+
+## Current Project
+
+🔧 
+
+---
+
+## Learning
+
+- C/C++
+- Git
+- Linux
+- Digital Electronics
+
+---
+
+## Portfolio
+
+➡ engineering-portfolio
+
+---
+
+## Connect
+
+LinkedIn: https://www.linkedin.com/in/thesamfatoki/
